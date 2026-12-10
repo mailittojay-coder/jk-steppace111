@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">JeKe StepPace</string>
+    <string name="widget_description">Steps taken today and progress toward your goal</string>
+</resources>
